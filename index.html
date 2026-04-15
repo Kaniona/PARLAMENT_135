@@ -1,0 +1,3576 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Жылдың Үздік Жобасы — Мектеп өмірін жақсарту бойынша оқушылардың ғылыми жобасы" />
+  <title>Жылдың Үздік Жобасы — 135 Мектеп Ғылыми Жобасы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    /* =============================================
+       CSS CUSTOM PROPERTIES & RESET
+    ============================================= */
+    :root {
+      --primary: #0C447C;
+      --primary-light: #1565A8;
+      --primary-dark: #082E56;
+      --accent: #2196F3;
+      --accent-light: #64B5F6;
+      --accent-glow: rgba(33, 150, 243, 0.5);
+      --gold: #F59E0B;
+      --gold-light: #FCD34D;
+      --white: #ffffff;
+      --gray-50: #F8FAFC;
+      --gray-100: #F1F5F9;
+      --gray-200: #E2E8F0;
+      --gray-300: #CBD5E1;
+      --gray-500: #64748B;
+      --gray-600: #475569;
+      --gray-700: #334155;
+      --gray-900: #0F172A;
+      --gradient-primary: linear-gradient(135deg, #0C447C 0%, #1a6bbf 50%, #2196F3 100%);
+      --gradient-hero: linear-gradient(160deg, #020c1b 0%, #071e3d 20%, #0C447C 50%, #1565A8 75%, #0d5fa3 100%);
+      --gradient-gold: linear-gradient(135deg, #F59E0B, #FCD34D, #F59E0B);
+      --shadow-sm: 0 1px 3px rgba(12, 68, 124, 0.08), 0 1px 2px rgba(12, 68, 124, 0.04);
+      --shadow-md: 0 4px 16px rgba(12, 68, 124, 0.12), 0 2px 8px rgba(12, 68, 124, 0.06);
+      --shadow-lg: 0 10px 40px rgba(12, 68, 124, 0.18), 0 4px 16px rgba(12, 68, 124, 0.08);
+      --shadow-xl: 0 25px 60px rgba(12, 68, 124, 0.22), 0 8px 24px rgba(12, 68, 124, 0.1);
+      --shadow-glow: 0 0 40px rgba(33, 150, 243, 0.2), 0 0 80px rgba(33, 150, 243, 0.1);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-xl: 32px;
+      --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      --font: 'Inter', sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font);
+      background: var(--white);
+      color: var(--gray-700);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    button {
+      cursor: pointer;
+      font-family: var(--font);
+      border: none;
+      outline: none;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* =============================================
+       SCROLLBAR
+    ============================================= */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--gray-100);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--primary-light);
+      border-radius: 3px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--primary);
+    }
+
+    /* =============================================
+       SECTION ANIMATIONS (Fade-In on Scroll)
+    ============================================= */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1), transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .fade-in-delay-1 {
+      transition-delay: 0.1s;
+    }
+
+    .fade-in-delay-2 {
+      transition-delay: 0.2s;
+    }
+
+    .fade-in-delay-3 {
+      transition-delay: 0.3s;
+    }
+
+    .fade-in-delay-4 {
+      transition-delay: 0.4s;
+    }
+
+    .section-title {
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 800;
+      color: var(--primary-dark);
+      text-align: center;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+
+    .section-subtitle {
+      font-size: 17px;
+      color: var(--gray-500);
+      text-align: center;
+      margin-bottom: 60px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-badge {
+      display: inline-block;
+      background: rgba(12, 68, 124, 0.08);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 6px 18px;
+      border-radius: 50px;
+      margin-bottom: 16px;
+    }
+
+    /* =============================================
+       NAVBAR
+    ============================================= */
+    #navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 16px 0;
+      transition: var(--transition);
+      background: rgba(7, 30, 61, 0.15);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    #navbar.scrolled {
+      background: rgba(12, 68, 124, 0.97);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      padding: 12px 0;
+      box-shadow: 0 4px 30px rgba(12, 68, 124, 0.3);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .nav-logo {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--white);
+      letter-spacing: -1px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-logo-badge {
+      background: var(--gradient-primary);
+      color: white;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 900;
+      box-shadow: 0 4px 15px rgba(33, 150, 243, 0.4);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 14px;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover {
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .nav-cta {
+      background: var(--accent) !important;
+      color: var(--white) !important;
+      padding: 8px 20px !important;
+      border-radius: 8px !important;
+      font-weight: 600 !important;
+      box-shadow: 0 4px 15px rgba(33, 150, 243, 0.35);
+    }
+
+    .nav-cta:hover {
+      background: #1976D2 !important;
+      box-shadow: 0 6px 20px rgba(33, 150, 243, 0.5) !important;
+      transform: translateY(-1px);
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: 8px;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: var(--transition);
+    }
+
+    .hamburger:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: var(--transition);
+      transform-origin: center;
+    }
+
+    .hamburger.active span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .hamburger.active span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+
+    .hamburger.active span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* Mobile menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(7, 25, 55, 0.98);
+      backdrop-filter: blur(20px);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+    }
+
+    .mobile-menu.open {
+      display: flex;
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .mobile-menu a {
+      color: var(--white);
+      font-size: 24px;
+      font-weight: 700;
+      padding: 12px 40px;
+      border-radius: 12px;
+      transition: var(--transition);
+      text-align: center;
+    }
+
+    .mobile-menu a:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: scale(1.03);
+    }
+
+    .mobile-close {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      color: white;
+      font-size: 28px;
+      cursor: pointer;
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      transition: var(--transition);
+    }
+
+    .mobile-close:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* =============================================
+       HERO SECTION
+    ============================================= */
+    #hero {
+      min-height: 100vh;
+      background: var(--gradient-hero);
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    /* Particle canvas */
+    #particleCanvas {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Noise texture overlay */
+    #hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Animated gradient mesh */
+    .gradient-mesh {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 600px 600px at 20% 50%, rgba(33, 150, 243, 0.15) 0%, transparent 70%),
+        radial-gradient(ellipse 500px 500px at 80% 30%, rgba(100, 181, 246, 0.1) 0%, transparent 70%),
+        radial-gradient(ellipse 400px 400px at 50% 80%, rgba(12, 68, 124, 0.2) 0%, transparent 70%);
+      animation: meshMove 20s ease-in-out infinite alternate;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    @keyframes meshMove {
+      0% { transform: scale(1) rotate(0deg); }
+      50% { transform: scale(1.1) rotate(2deg); }
+      100% { transform: scale(1) rotate(-2deg); }
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    /* Floating animated circles */
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.12;
+      animation: float linear infinite;
+    }
+
+    .circle-1 {
+      width: 80px;
+      height: 80px;
+      background: #64B5F6;
+      top: 15%;
+      left: 10%;
+      animation-duration: 12s;
+    }
+
+    .circle-2 {
+      width: 140px;
+      height: 140px;
+      background: #2196F3;
+      top: 60%;
+      left: 5%;
+      animation-duration: 18s;
+      animation-delay: -4s;
+    }
+
+    .circle-3 {
+      width: 60px;
+      height: 60px;
+      background: #90CAF9;
+      top: 30%;
+      left: 80%;
+      animation-duration: 9s;
+      animation-delay: -2s;
+    }
+
+    .circle-4 {
+      width: 200px;
+      height: 200px;
+      background: #1565A8;
+      top: 70%;
+      left: 75%;
+      animation-duration: 22s;
+      animation-delay: -8s;
+    }
+
+    .circle-5 {
+      width: 40px;
+      height: 40px;
+      background: #BBDEFB;
+      top: 80%;
+      left: 40%;
+      animation-duration: 7s;
+      animation-delay: -1s;
+    }
+
+    .circle-6 {
+      width: 100px;
+      height: 100px;
+      background: #42A5F5;
+      top: 20%;
+      left: 50%;
+      animation-duration: 15s;
+      animation-delay: -6s;
+    }
+
+    .circle-7 {
+      width: 30px;
+      height: 30px;
+      background: #E3F2FD;
+      top: 50%;
+      left: 30%;
+      animation-duration: 6s;
+      animation-delay: -3s;
+    }
+
+    .circle-8 {
+      width: 70px;
+      height: 70px;
+      background: #1976D2;
+      top: 10%;
+      left: 65%;
+      animation-duration: 13s;
+      animation-delay: -9s;
+    }
+
+    .circle-9 {
+      width: 50px;
+      height: 50px;
+      background: #BBDEFB;
+      top: 88%;
+      left: 18%;
+      animation-duration: 10s;
+      animation-delay: -5s;
+    }
+
+    .circle-10 {
+      width: 160px;
+      height: 160px;
+      background: #0C447C;
+      top: 40%;
+      left: 90%;
+      animation-duration: 20s;
+      animation-delay: -11s;
+    }
+
+    .circle-11 {
+      width: 90px;
+      height: 90px;
+      background: #2196F3;
+      top: 92%;
+      left: 60%;
+      animation-duration: 16s;
+      animation-delay: -7s;
+    }
+
+    .circle-12 {
+      width: 25px;
+      height: 25px;
+      background: #64B5F6;
+      top: 5%;
+      left: 35%;
+      animation-duration: 8s;
+      animation-delay: -2s;
+    }
+
+    /* Glowing orbs for depth */
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      pointer-events: none;
+    }
+
+    .orb-1 {
+      width: 500px;
+      height: 500px;
+      background: rgba(33, 150, 243, 0.18);
+      top: -100px;
+      right: -100px;
+    }
+
+    .orb-2 {
+      width: 400px;
+      height: 400px;
+      background: rgba(12, 68, 124, 0.25);
+      bottom: -80px;
+      left: -80px;
+    }
+
+    .orb-3 {
+      width: 300px;
+      height: 300px;
+      background: rgba(100, 181, 246, 0.12);
+      top: 40%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) rotate(0deg) scale(1);
+      }
+
+      33% {
+        transform: translateY(-30px) rotate(120deg) scale(1.05);
+      }
+
+      66% {
+        transform: translateY(15px) rotate(240deg) scale(0.97);
+      }
+
+      100% {
+        transform: translateY(0) rotate(360deg) scale(1);
+      }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 120px 0 80px;
+      text-align: center;
+      width: 100%;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      padding: 8px 20px;
+      border-radius: 50px;
+      margin-bottom: 32px;
+      backdrop-filter: blur(10px);
+      animation: fadeDown 0.8s ease both;
+    }
+
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      background: #4CAF50;
+      border-radius: 50%;
+      box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.3);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.3);
+      }
+
+      50% {
+        box-shadow: 0 0 0 6px rgba(76, 175, 80, 0.1);
+      }
+    }
+
+    @keyframes fadeDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-title {
+      font-size: clamp(36px, 6vw, 80px);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.1;
+      letter-spacing: -2px;
+      margin-bottom: 24px;
+      animation: fadeUp 0.9s ease 0.2s both;
+      text-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero-title span {
+      background: linear-gradient(90deg, #64B5F6, #E3F2FD, #ffffff, #BBDEFB, #64B5F6);
+      background-size: 300% 100%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: shimmerText 6s ease-in-out infinite;
+    }
+
+    @keyframes shimmerText {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .hero-subtitle {
+      font-size: clamp(16px, 2.5vw, 22px);
+      color: rgba(255, 255, 255, 0.75);
+      max-width: 620px;
+      margin: 0 auto 48px;
+      line-height: 1.6;
+      font-weight: 400;
+      animation: fadeUp 0.9s ease 0.35s both;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+      animation: fadeUp 0.9s ease 0.5s both;
+    }
+
+    .btn-primary {
+      background: var(--white);
+      color: var(--primary);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 16px 32px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: var(--transition);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary::before {
+      content: '';
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      right: -2px;
+      bottom: -2px;
+      background: linear-gradient(90deg, #64B5F6, #2196F3, #0C447C, #64B5F6);
+      background-size: 300% 100%;
+      border-radius: 14px;
+      z-index: -1;
+      animation: shimmerBorder 4s ease-in-out infinite;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .btn-primary:hover::before {
+      opacity: 1;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25), 0 0 30px rgba(33, 150, 243, 0.2);
+    }
+
+    @keyframes shimmerBorder {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.08);
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      color: var(--white);
+      font-size: 15px;
+      font-weight: 600;
+      padding: 14px 32px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: var(--transition);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(255, 255, 255, 0.6);
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15), 0 0 20px rgba(255, 255, 255, 0.1);
+    }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 36px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      animation: fadeUp 1s ease 0.8s both;
+    }
+
+    .hero-scroll span {
+      color: rgba(255, 255, 255, 0.5);
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .scroll-arrow {
+      width: 36px;
+      height: 36px;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: bounce 2s infinite;
+    }
+
+    .scroll-arrow svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: rgba(255, 255, 255, 0.7);
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    @keyframes bounce {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(8px);
+      }
+    }
+
+    /* Hero stats */
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 64px;
+      flex-wrap: wrap;
+      animation: fadeUp 0.9s ease 0.65s both;
+    }
+
+    .hero-stat {
+      text-align: center;
+      padding: 0 20px;
+      border-right: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .hero-stat:last-child {
+      border-right: none;
+    }
+
+    .hero-stat-num {
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--white);
+      display: block;
+      letter-spacing: -1px;
+    }
+
+    .hero-stat-label {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.55);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    /* =============================================
+       ABOUT SECTION
+    ============================================= */
+    #about {
+      padding: 100px 0;
+      background: var(--white);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-bottom: 60px;
+    }
+
+    .about-card {
+      background: var(--gray-50);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-lg);
+      padding: 36px 28px;
+      text-align: center;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--gradient-primary);
+      transform: scaleX(0);
+      transition: var(--transition);
+      transform-origin: left;
+    }
+
+    .about-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .about-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg), var(--shadow-glow);
+      border-color: transparent;
+    }
+
+    .about-icon {
+      width: 72px;
+      height: 72px;
+      background: var(--gradient-primary);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      font-size: 30px;
+      box-shadow: 0 8px 24px rgba(12, 68, 124, 0.25);
+      transition: var(--transition);
+    }
+
+    .about-card:hover .about-icon {
+      transform: rotate(5deg) scale(1.12);
+      box-shadow: 0 12px 32px rgba(12, 68, 124, 0.35), 0 0 20px var(--accent-glow);
+    }
+
+    .about-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 12px;
+    }
+
+    .about-card p {
+      font-size: 15px;
+      color: var(--gray-500);
+      line-height: 1.65;
+    }
+
+    .about-text {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 17px;
+      color: var(--gray-600);
+      line-height: 1.8;
+      padding: 40px;
+      background: linear-gradient(135deg, rgba(12, 68, 124, 0.04), rgba(33, 150, 243, 0.04));
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--gray-200);
+      position: relative;
+    }
+
+    .about-text::before {
+      content: '"';
+      position: absolute;
+      top: -20px;
+      left: 30px;
+      font-size: 120px;
+      color: var(--primary);
+      opacity: 0.08;
+      line-height: 1;
+      font-family: Georgia, serif;
+    }
+
+    /* =============================================
+       RESEARCH SECTION
+    ============================================= */
+    #research {
+      padding: 100px 0;
+      background: linear-gradient(180deg, var(--gray-50) 0%, var(--white) 100%);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-bottom: 72px;
+    }
+
+    .stat-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-lg);
+      padding: 36px 24px;
+      text-align: center;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stat-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--gradient-primary);
+    }
+
+    .stat-card:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: var(--shadow-lg), var(--shadow-glow);
+    }
+
+    .stat-number {
+      font-size: 52px;
+      font-weight: 900;
+      color: var(--primary);
+      line-height: 1;
+      letter-spacing: -2px;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .stat-suffix {
+      font-size: 32px;
+      font-weight: 700;
+    }
+
+    .stat-label {
+      font-size: 14px;
+      color: var(--gray-500);
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    /* Bar chart */
+    .chart-section {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-xl);
+      padding: 48px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .chart-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 36px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .chart-title::before {
+      content: '';
+      width: 4px;
+      height: 24px;
+      background: var(--gradient-primary);
+      border-radius: 2px;
+      display: block;
+    }
+
+    .bar-chart {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 180px 1fr 60px;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .bar-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--gray-700);
+      text-align: right;
+    }
+
+    .bar-track {
+      height: 14px;
+      background: var(--gray-100);
+      border-radius: 7px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 7px;
+      background: var(--gradient-primary);
+      width: 0;
+      transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 2px 8px rgba(12, 68, 124, 0.25);
+    }
+
+    .bar-value {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    /* =============================================
+       INTERACTIVE WORLD MAP
+    ============================================= */
+    #world {
+      padding: 100px 0;
+      background: var(--white);
+    }
+
+    /* =============================================
+       PRIDE SECTION — Мектебіміздің мақтанышы
+    ============================================= */
+    #pride {
+      background: linear-gradient(160deg, #071e3d 0%, #0C447C 60%, #1565A8 100%);
+      padding: 100px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #pride::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 70% 50%, rgba(33, 150, 243, 0.15) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .pride-header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .pride-header .section-badge {
+      background: rgba(255, 255, 255, 0.12);
+      color: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      letter-spacing: 2px;
+    }
+
+    .pride-header .section-title {
+      color: var(--white);
+      font-size: clamp(30px, 4vw, 48px);
+    }
+
+    .pride-header .section-subtitle {
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: 16px;
+    }
+
+    /* Student praise card */
+    .student-quote {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(16px);
+      border-radius: var(--radius-xl);
+      padding: 40px 48px;
+      max-width: 820px;
+      margin: 0 auto 60px;
+      text-align: center;
+      position: relative;
+    }
+
+    .student-quote::before {
+      content: '❝';
+      position: absolute;
+      top: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 60px;
+      color: rgba(100, 181, 246, 0.4);
+      line-height: 1;
+    }
+
+    .student-quote-name {
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--white);
+      margin-bottom: 6px;
+      letter-spacing: -0.5px;
+    }
+
+    .student-quote-grade {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent-light);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .student-quote-text {
+      font-size: 16px;
+      line-height: 1.8;
+      color: rgba(255, 255, 255, 0.88);
+      font-style: italic;
+    }
+
+    .student-stars {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 20px;
+      font-size: 22px;
+    }
+
+    /* Diploma grid */
+    .diplomas-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .diploma-card {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      backdrop-filter: blur(10px);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .diploma-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      border-color: rgba(100, 181, 246, 0.4);
+    }
+
+    .diploma-img-wrap {
+      width: 100%;
+      aspect-ratio: 4/3;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .diploma-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .diploma-card:hover .diploma-img-wrap img {
+      transform: scale(1.05);
+    }
+
+    .diploma-label {
+      padding: 18px 20px;
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.85);
+      text-align: center;
+      letter-spacing: 0.3px;
+    }
+
+    /* Lightbox */
+    .diploma-lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(0, 0, 0, 0.9);
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .diploma-lightbox.open {
+      display: flex;
+    }
+
+    .diploma-lightbox img {
+      max-width: 90vw;
+      max-height: 88vh;
+      border-radius: var(--radius-md);
+      box-shadow: 0 0 60px rgba(0, 0, 0, 0.8);
+      object-fit: contain;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 20px;
+      right: 24px;
+      color: white;
+      font-size: 36px;
+      cursor: pointer;
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      transition: background 0.2s;
+    }
+
+    .lightbox-close:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    @media (max-width: 640px) {
+      .diplomas-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .student-quote {
+        padding: 32px 24px;
+      }
+    }
+
+    /* Mobile Slide-Up Modal */
+    .mobile-map-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: flex-end;
+      pointer-events: none;
+      visibility: hidden;
+    }
+
+    .mobile-map-modal.active {
+      pointer-events: auto;
+      visibility: visible;
+    }
+
+    .modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .mobile-map-modal.active .modal-backdrop {
+      opacity: 1;
+    }
+
+    .modal-content-wrap {
+      position: relative;
+      width: 100%;
+      background: var(--white);
+      border-radius: 24px 24px 0 0;
+      padding: 30px 24px 40px;
+      transform: translateY(100%);
+      transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      z-index: 10;
+    }
+
+    .mobile-map-modal.active .modal-content-wrap {
+      transform: translateY(0);
+    }
+
+    .modal-drag {
+      width: 40px;
+      height: 4px;
+      background: var(--gray-300);
+      border-radius: 2px;
+      margin: 0 auto 20px;
+    }
+
+    /* =============================================
+       TIMELINE SECTION
+    ============================================= */
+    #timeline {
+      padding: 100px 0;
+      background: linear-gradient(180deg, var(--gray-50) 0%, var(--white) 100%);
+    }
+
+    .timeline-wrap {
+      position: relative;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .timeline-wrap::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(180deg, var(--primary) 0%, var(--accent) 100%);
+      transform: translateX(-50%);
+      z-index: 0;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 1fr 60px 1fr;
+      gap: 0;
+      align-items: start;
+      margin-bottom: 48px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-left {
+      text-align: right;
+      padding: 0 24px 0 0;
+    }
+
+    .timeline-right {
+      padding: 0 0 0 24px;
+    }
+
+    .timeline-item:nth-child(even) .timeline-left {
+      order: 3;
+      text-align: left;
+      padding: 0 0 0 24px;
+    }
+
+    .timeline-item:nth-child(even) .timeline-right {
+      order: 1;
+      text-align: right;
+      padding: 0 24px 0 0;
+    }
+
+    .timeline-item:nth-child(even) .timeline-center {
+      order: 2;
+    }
+
+    .timeline-center {
+      display: flex;
+      justify-content: center;
+    }
+
+    .timeline-dot {
+      width: 48px;
+      height: 48px;
+      background: var(--gradient-primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      box-shadow: 0 0 0 6px rgba(12, 68, 124, 0.12), var(--shadow-md);
+      transition: var(--transition);
+      flex-shrink: 0;
+    }
+
+    .timeline-item:hover .timeline-dot {
+      transform: scale(1.15);
+      box-shadow: 0 0 0 10px rgba(12, 68, 124, 0.1), var(--shadow-lg);
+    }
+
+    .timeline-month {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .timeline-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--gray-900);
+      margin-bottom: 6px;
+    }
+
+    .timeline-desc {
+      font-size: 14px;
+      color: var(--gray-500);
+      line-height: 1.6;
+    }
+
+    .timeline-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      transition: var(--transition);
+    }
+
+    .timeline-card:hover {
+      border-color: rgba(12, 68, 124, 0.2);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* =============================================
+       PARLIAMENT SECTION
+    ============================================= */
+    #team {
+      padding: 100px 0;
+      background: linear-gradient(180deg, var(--white) 0%, var(--gray-50) 100%);
+    }
+
+    .parliament-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 28px;
+    }
+
+    .parliament-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      text-align: center;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .parliament-card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: var(--shadow-xl), 0 0 30px rgba(33, 150, 243, 0.15);
+      border-color: transparent;
+    }
+
+    .parliament-photo-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3/4;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--gray-100), var(--gray-200));
+    }
+
+    .parliament-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .parliament-card:hover .parliament-photo-wrap img {
+      transform: scale(1.06);
+    }
+
+    .parliament-photo-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      color: var(--gray-300);
+    }
+
+    .parliament-photo-placeholder svg {
+      width: 48px;
+      height: 48px;
+      opacity: 0.5;
+    }
+
+    .parliament-photo-placeholder span {
+      font-size: 12px;
+      color: var(--gray-300);
+      font-weight: 500;
+    }
+
+    .parliament-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 60%;
+      background: linear-gradient(to top, rgba(7, 30, 61, 0.85) 0%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .parliament-num {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--gradient-primary);
+      color: white;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 50px;
+      letter-spacing: 0.5px;
+    }
+
+    .parliament-info {
+      padding: 16px 14px 18px;
+    }
+
+    .parliament-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 5px;
+      line-height: 1.3;
+    }
+
+    .parliament-fraction {
+      font-size: 12px;
+      color: var(--gray-500);
+      font-weight: 500;
+      padding: 3px 10px;
+      background: rgba(12, 68, 124, 0.07);
+      border-radius: 50px;
+      display: inline-block;
+    }
+
+    .star-students {
+      margin-top: 88px;
+      padding-top: 72px;
+      border-top: 1px solid var(--gray-200);
+    }
+
+    .star-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .star-title {
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+      letter-spacing: -0.4px;
+    }
+
+    .star-subtitle {
+      max-width: 560px;
+      margin: 0 auto;
+      font-size: 16px;
+      color: var(--gray-500);
+    }
+
+    .star-ranks {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .star-rank-block {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .star-rank-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .star-rank-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px 14px;
+      border-radius: 50px;
+      background: var(--gradient-primary);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+
+    .star-rank-desc {
+      font-size: 14px;
+      color: var(--gray-500);
+    }
+
+    .star-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .star-grid-single {
+      grid-template-columns: minmax(220px, 280px);
+      justify-content: center;
+    }
+
+    /* =============================================
+       CONTACT SECTION
+    ============================================= */
+    #contact {
+      padding: 100px 0;
+      background: linear-gradient(160deg, #071e3d 0%, #0C447C 50%, #1565A8 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #contact::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    #contact .section-title {
+      color: var(--white);
+    }
+
+    #contact .section-subtitle {
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    #contact .section-badge {
+      background: rgba(255, 255, 255, 0.12);
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .contact-form-wrap {
+      max-width: 620px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-form {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: var(--radius-xl);
+      padding: 48px;
+      backdrop-filter: blur(20px);
+    }
+
+    .form-group {
+      margin-bottom: 24px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 8px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      font-size: 15px;
+      color: var(--white);
+      font-family: var(--font);
+      transition: var(--transition);
+      outline: none;
+    }
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: rgba(255, 255, 255, 0.35);
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: rgba(33, 150, 243, 0.7);
+      background: rgba(255, 255, 255, 0.12);
+      box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.15);
+    }
+
+    .form-group input.error,
+    .form-group textarea.error {
+      border-color: rgba(244, 67, 54, 0.7);
+      box-shadow: 0 0 0 3px rgba(244, 67, 54, 0.1);
+    }
+
+    .form-group textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .form-error-msg {
+      font-size: 13px;
+      color: #ff6b6b;
+      margin-top: 6px;
+      display: none;
+    }
+
+    .form-error-msg.show {
+      display: block;
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--gradient-primary);
+      color: var(--white);
+      font-size: 16px;
+      font-weight: 700;
+      padding: 18px 32px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(12, 68, 124, 0.4);
+    }
+
+    .btn-submit::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 0;
+      height: 0;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      transition: width 0.6s ease, height 0.6s ease;
+    }
+
+    .btn-submit:hover::before {
+      width: 400px;
+      height: 400px;
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 40px rgba(12, 68, 124, 0.5);
+    }
+
+    .btn-submit:active {
+      transform: translateY(0);
+    }
+
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 32px;
+    }
+
+    .form-success.show {
+      display: block;
+    }
+
+    .form-success-icon {
+      width: 80px;
+      height: 80px;
+      background: rgba(76, 175, 80, 0.15);
+      border: 2px solid rgba(76, 175, 80, 0.4);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      font-size: 36px;
+    }
+
+    .form-success h3 {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 10px;
+    }
+
+    .form-success p {
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 15px;
+    }
+
+    /* =============================================
+       FOOTER
+    ============================================= */
+    footer {
+      background: var(--gray-900);
+      color: rgba(255, 255, 255, 0.7);
+      padding: 48px 0 32px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      margin-bottom: 28px;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-logo-badge {
+      width: 46px;
+      height: 46px;
+      background: var(--gradient-primary);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 900;
+      color: white;
+      box-shadow: 0 4px 15px rgba(12, 68, 124, 0.3);
+    }
+
+    .footer-logo-text {
+      color: var(--white);
+    }
+
+    .footer-logo-name {
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .footer-logo-tag {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 12px;
+    }
+
+    .footer-social {
+      width: 42px;
+      height: 42px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 16px;
+      transition: var(--transition);
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .footer-social:hover {
+      border-color: transparent;
+      color: white;
+      transform: translateY(-3px) scale(1.08);
+    }
+
+    .footer-social.instagram:hover {
+      background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+      box-shadow: 0 6px 20px rgba(225, 48, 108, 0.4);
+    }
+
+    .footer-social.tiktok:hover {
+      background: #000000;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5), inset 0 0 10px rgba(255, 0, 80, 0.3), inset 0 0 10px rgba(0, 242, 234, 0.3);
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-copy {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.4);
+    }
+
+    .footer-copy span {
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.4);
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    /* =============================================
+       RESPONSIVE
+    ============================================= */
+    @media (max-width: 1024px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .parliament-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .star-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .star-grid-single {
+        grid-template-columns: minmax(220px, 280px);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .world-mobile-grid {
+        display: grid;
+      }
+
+      .bar-row {
+        grid-template-columns: 100px 1fr 50px;
+      }
+
+      .bar-label {
+        font-size: 12px;
+      }
+
+      .chart-section {
+        padding: 28px;
+      }
+
+      .contact-form {
+        padding: 28px;
+      }
+
+      .star-rank-head {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .hero-stats {
+        gap: 20px;
+      }
+
+      .hero-stat {
+        padding: 0 10px;
+      }
+
+      .hero-stat-num {
+        font-size: 26px;
+      }
+
+      .timeline-wrap::before {
+        left: 24px;
+      }
+
+      .timeline-item {
+        grid-template-columns: 48px 1fr;
+        grid-template-rows: auto;
+      }
+
+      .timeline-left {
+        order: 2 !important;
+        text-align: left !important;
+        padding: 0 0 0 16px !important;
+      }
+
+      .timeline-right {
+        order: 2 !important;
+        text-align: left !important;
+        padding: 0 0 0 16px !important;
+      }
+
+      .timeline-center {
+        order: 1;
+        justify-content: flex-start;
+      }
+
+      .timeline-item:nth-child(even) .timeline-left,
+      .timeline-item:nth-child(even) .timeline-right {
+        padding: 0 0 0 16px !important;
+        text-align: left !important;
+      }
+
+      .timeline-item:nth-child(even) .timeline-center {
+        order: 1;
+      }
+
+      /* Collapse the grid into a simple two-column for mobile */
+      .timeline-item {
+        display: flex;
+        gap: 16px;
+      }
+
+      .timeline-right {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .parliament-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .star-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .world-mobile-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .btn-primary,
+      .btn-outline {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .parliament-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+
+      .star-rank-block {
+        padding: 18px;
+      }
+
+      .star-grid,
+      .star-grid-single {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .hero-stats {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .hero-stat {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        padding: 0 0 16px;
+      }
+
+      .hero-stat:last-child {
+        border-bottom: none;
+      }
+
+      .about-text {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- =============================================
+       NAVBAR
+  ============================================= -->
+  <nav id="navbar" role="navigation" aria-label="Негізгі навигация">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo" aria-label="Басты бетке өту">
+          <div class="nav-logo-badge" aria-hidden="true">ЖҮЖ</div>
+          <span>Жылдың Үздік Жобасы</span>
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="#hero">Басты</a></li>
+          <li><a href="#about">Жоба туралы</a></li>
+          <li><a href="#research">Зерттеу</a></li>
+          <li><a href="#pride">Мақтанышымыз</a></li>
+          <li><a href="#team">Мектеп парламенті</a></li>
+          <li><a href="#contact" class="nav-cta">Байланыс</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Мобильді мәзірді ашу" aria-expanded="false"
+          aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Мобильді навигация">
+    <button class="mobile-close" id="mobileClose" aria-label="Мәзірді жабу">✕</button>
+    <a href="#hero" id="mob-link-1" onclick="closeMobileMenu()">Басты</a>
+    <a href="#about" id="mob-link-2" onclick="closeMobileMenu()">Жоба туралы</a>
+    <a href="#research" id="mob-link-3" onclick="closeMobileMenu()">Зерттеу</a>
+    <a href="#pride" id="mob-link-4" onclick="closeMobileMenu()">Мақтанышымыз</a>
+    <a href="#team" id="mob-link-5" onclick="closeMobileMenu()">Мектеп парламенті</a>
+    <a href="#contact" id="mob-link-6" onclick="closeMobileMenu()">Байланыс</a>
+  </div>
+
+  <!-- =============================================
+       HERO SECTION
+  ============================================= -->
+  <section id="hero" aria-label="Бас бет">
+    <div class="gradient-mesh" aria-hidden="true"></div>
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+    <div class="hero-bg">
+      <!-- Floating animated circles -->
+      <div class="circle circle-1" aria-hidden="true"></div>
+      <div class="circle circle-2" aria-hidden="true"></div>
+      <div class="circle circle-3" aria-hidden="true"></div>
+      <div class="circle circle-4" aria-hidden="true"></div>
+      <div class="circle circle-5" aria-hidden="true"></div>
+      <div class="circle circle-6" aria-hidden="true"></div>
+      <div class="circle circle-7" aria-hidden="true"></div>
+      <div class="circle circle-8" aria-hidden="true"></div>
+      <div class="circle circle-9" aria-hidden="true"></div>
+      <div class="circle circle-10" aria-hidden="true"></div>
+      <div class="circle circle-11" aria-hidden="true"></div>
+      <div class="circle circle-12" aria-hidden="true"></div>
+      <!-- Glow orbs -->
+      <div class="orb orb-1" aria-hidden="true"></div>
+      <div class="orb orb-2" aria-hidden="true"></div>
+      <div class="orb orb-3" aria-hidden="true"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot" aria-hidden="true"></span>
+          Мектеп ғылыми жобасы · 2025–2026
+        </div>
+        <h1 class="hero-title">
+          «<span>Жылдың Үздік</span><br>Жобасы»
+        </h1>
+        <p class="hero-subtitle">
+          Мектеп өмірін жақсарту — оқушылардың өзі арқылы
+        </p>
+        <div class="hero-buttons">
+          <a href="#about" class="btn-primary" id="hero-btn-1">
+            Жоба туралы білу ↓
+          </a>
+          <a href="#research" class="btn-outline" id="hero-btn-2">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+            Презентацияны көру
+          </a>
+        </div>
+        <div class="hero-stats" aria-label="Жоба статистикасы">
+          <div class="hero-stat">
+            <span class="hero-stat-num">120+</span>
+            <span class="hero-stat-label">Оқушы</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">6</span>
+            <span class="hero-stat-label">Ай жұмыс</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">85%</span>
+            <span class="hero-stat-label">Оң нәтиже</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">3</span>
+            <span class="hero-stat-label">Зерттеу әдісі</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Төменге</span>
+      <div class="scroll-arrow">
+        <svg viewBox="0 0 24 24">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       ABOUT SECTION
+  ============================================= -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div style="text-align:center;" class="fade-in">
+        <span class="section-badge">Жоба туралы</span>
+        <h2 class="section-title" id="about-title">Біздің Жоба</h2>
+        <p class="section-subtitle">Мектептегі өзекті мәселелерді оқушылардың өзі арқылы шешу — біздің басты мақсатымыз
+        </p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card fade-in fade-in-delay-1">
+          <div class="about-icon" aria-hidden="true">🎯</div>
+          <h3>Мақсат</h3>
+          <p>Мектептегі өзекті мәселелерді анықтап, оқушылардың белсенді қатысуымен тиімді шешімдер жасау.</p>
+        </div>
+        <div class="about-card fade-in fade-in-delay-2">
+          <div class="about-icon" aria-hidden="true">🚀</div>
+          <h3>Міндет</h3>
+          <p>Оқушылардың өзін-өзі басқаруын дамыту, жауапкершілік сезімін арттыру және командалық жұмыс дағдыларын
+            қалыптастыру.</p>
+        </div>
+        <div class="about-card fade-in fade-in-delay-3">
+          <div class="about-icon" aria-hidden="true">🌱</div>
+          <h3>Нәтиже</h3>
+          <p>Экологиялық және әлеуметтік білім беру арқылы оқушылардың сапалы болашаққа дайын болуын қамтамасыз ету.</p>
+        </div>
+      </div>
+      <div class="about-text fade-in">
+        «Жылдың Үздік Жобасы» — мектеп оқушылары өздерінің мектеп ортасындағы мәселелерді зерттеп, оны шешудің нақты
+        жолдарын ұсынатын бірегей бастама. Алты айлық зерттеу барысында 120-дан астам оқушы белсенді қатысып, үш зерттеу
+        әдісі арқылы деректер жиналды. Нәтижесінде 85% оң өзгеріске қол жеткізілді.
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       RESEARCH SECTION
+  ============================================= -->
+  <section id="research" aria-labelledby="research-title">
+    <div class="container">
+      <div style="text-align:center;" class="fade-in">
+        <span class="section-badge">Зерттеу</span>
+        <h2 class="section-title" id="research-title">Зерттеу нәтижелері</h2>
+        <p class="section-subtitle">Алты ай бойы жүргізілген жан-жақты зерттеудің негізгі нәтижелері</p>
+      </div>
+      <!-- Stat counters -->
+      <div class="stats-grid" id="statsGrid">
+        <div class="stat-card fade-in fade-in-delay-1">
+          <span class="stat-number" data-target="120" data-suffix="+">0</span>
+          <span class="stat-label">Оқушы қатысты</span>
+        </div>
+        <div class="stat-card fade-in fade-in-delay-2">
+          <span class="stat-number" data-target="3" data-suffix="">0</span>
+          <span class="stat-label">Зерттеу әдісі</span>
+        </div>
+        <div class="stat-card fade-in fade-in-delay-3">
+          <span class="stat-number" data-target="85" data-suffix="%">0</span>
+          <span class="stat-label">Оң нәтиже</span>
+        </div>
+        <div class="stat-card fade-in fade-in-delay-4">
+          <span class="stat-number" data-target="6" data-suffix="">0</span>
+          <span class="stat-label">Ай жұмыс</span>
+        </div>
+      </div>
+      <!-- Bar chart -->
+      <div class="chart-section fade-in">
+        <div class="chart-title">Зерттеу бойынша негізгі көрсеткіштер</div>
+        <div class="bar-chart" id="barChart">
+          <div class="bar-row">
+            <span class="bar-label">Оқушы белсенділігі</span>
+            <div class="bar-track">
+              <div class="bar-fill" data-width="88"></div>
+            </div>
+            <span class="bar-value">88%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Ата-ана қолдауы</span>
+            <div class="bar-track">
+              <div class="bar-fill" data-width="74"></div>
+            </div>
+            <span class="bar-value">74%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Мұғалім бағасы</span>
+            <div class="bar-track">
+              <div class="bar-fill" data-width="92"></div>
+            </div>
+            <span class="bar-value">92%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Жоба тиімділігі</span>
+            <div class="bar-track">
+              <div class="bar-fill" data-width="85"></div>
+            </div>
+            <span class="bar-value">85%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Экология деңгейі</span>
+            <div class="bar-track">
+              <div class="bar-fill" data-width="67"></div>
+            </div>
+            <span class="bar-value">67%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       PRIDE SECTION — Мектебіміздің мақтанышы
+  ============================================= -->
+  <section id="pride" aria-labelledby="pride-title">
+
+    <div class="container">
+      <!-- Section header -->
+      <div class="pride-header fade-in">
+        <span class="section-badge">🏆 Мектебіміздің мақтанышы</span>
+        <h2 class="section-title" id="pride-title">Мектебіміздің мақтанышы</h2>
+        <p class="section-subtitle">Біздің оқушыларымыздың жеткен жетістіктері — мектебіміздің ұлы мақтанышы!</p>
+      </div>
+
+      <!-- Student praise card -->
+      <div class="student-quote fade-in fade-in-delay-1">
+        <div class="student-quote-name">Бердіхан Мади</div>
+        <div class="student-quote-grade">10-сынып оқушысы · Республикалық жүлдегер</div>
+        <p class="student-quote-text">
+          Мади — мектебіміздің шынайы мақтанышы! Ол «Балалардың қауіпсіздігін қамтамасыз ету» республикалық форумының
+          белсенді қатысушысы ретінде ЮНИСЕФ пен Қазақстан Республикасының Бала құқықтары жөніндегі уәкілінен дипломдар
+          мен сертификаттар алды. Сонымен бірге, республикалық пікірсайыс турнирінің жеңімпазы атанып, III дәрежелі
+          диплом иегері болды. Мадидің белсенділігі, батылдығы және жетістіктері — біздің бүкіл мектеп қауымдастығымызға
+          үлгі! Сен — болашақтың жұлдызысың, Мади! ⭐
+        </p>
+        <div class="student-stars">⭐⭐⭐⭐⭐</div>
+      </div>
+
+      <!-- Diplomas grid -->
+      <div class="diplomas-grid fade-in fade-in-delay-2">
+
+        <div class="diploma-card"
+          onclick="openLightbox('diploma1.jpg', 'Балалардың қауіпсіздігі — Диплом (ЮНИСЕФ, 2024)')">
+          <div class="diploma-img-wrap">
+            <img src="diploma1.jpg" alt="Бердіхан Мади — ЮНИСЕФ диплом 2024" loading="lazy" />
+          </div>
+          <div class="diploma-label">🏅 ЮНИСЕФ Диплом · Балалардың қауіпсіздігі форумы · Астана, 2024</div>
+        </div>
+
+        <div class="diploma-card"
+          onclick="openLightbox('diploma2.jpg', 'Балалардың қауіпсіздігі — Сертификат (ЮНИСЕФ, 2025)')">
+          <div class="diploma-img-wrap">
+            <img src="diploma2.jpg" alt="Бердіхан Мади — ЮНИСЕФ сертификат 2025" loading="lazy" />
+          </div>
+          <div class="diploma-label">📜 Сертификат · Балалардың қауіпсіздігі форумы · Астана, 2025</div>
+        </div>
+
+        <div class="diploma-card"
+          onclick="openLightbox('diploma3.jpg', 'Республикалық пікірсайыс турнирі — Ең мақсаты айқын ойыншы (2025)')">
+          <div class="diploma-img-wrap">
+            <img src="diploma3.jpg" alt="Бердіхан Мади — Пікірсайыс турнирі диплом 2025" loading="lazy" />
+          </div>
+          <div class="diploma-label">🎖️ Республикалық пікірсайыс · «Ең мақсаты айқын ойыншы» · Алматы, 2025</div>
+        </div>
+
+        <div class="diploma-card"
+          onclick="openLightbox('diploma4.jpg', 'Республикалық пікірсайыс турнирі — III дәрежелі диплом жеңімпазы (2025)')">
+          <div class="diploma-img-wrap">
+            <img src="diploma4.jpg" alt="Бердіхан Мади — III дәрежелі диплом жеңімпаз 2025" loading="lazy" />
+          </div>
+          <div class="diploma-label">🥉 III дәрежелі Диплом · Республикалық пікірсайыс жеңімпазы · Семей, 2025</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Diploma Lightbox -->
+  <div class="diploma-lightbox" id="diplomaLightbox" onclick="closeLightbox()">
+    <span class="lightbox-close" onclick="closeLightbox()">✕</span>
+    <img src="" id="lightboxImg" alt="" />
+  </div>
+
+
+
+
+  <!-- =============================================
+       TIMELINE SECTION
+  ============================================= -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="container">
+      <div style="text-align:center;" class="fade-in">
+        <span class="section-badge">Кезеңдер</span>
+        <h2 class="section-title" id="timeline-title">Жоба кезеңдері</h2>
+        <p class="section-subtitle">Жобамыздың бесінші айлық жол картасы</p>
+      </div>
+      <div class="timeline-wrap">
+
+        <div class="timeline-item fade-in">
+          <div class="timeline-left">
+            <div class="timeline-card">
+              <div class="timeline-month">Қыркүйек</div>
+              <div class="timeline-title">Мәселені анықтау</div>
+              <div class="timeline-desc">Мектептегі өзекті мәселелерді зерттеу, сауалнама жүргізу, деректер жинау және
+                бастапқы бағалау.</div>
+            </div>
+          </div>
+          <div class="timeline-center">
+            <div class="timeline-dot" aria-hidden="true">🔍</div>
+          </div>
+          <div class="timeline-right"></div>
+        </div>
+
+        <div class="timeline-item fade-in fade-in-delay-1">
+          <div class="timeline-left"></div>
+          <div class="timeline-center">
+            <div class="timeline-dot" aria-hidden="true">📊</div>
+          </div>
+          <div class="timeline-right">
+            <div class="timeline-card">
+              <div class="timeline-month">Қазан</div>
+              <div class="timeline-title">Зерттеу жүргізу</div>
+              <div class="timeline-desc">Үш зерттеу әдісін қолдану: сауалнама, бақылау, сараптамалық сұхбат. 120+ оқушы
+                қатысты.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-in fade-in-delay-2">
+          <div class="timeline-left">
+            <div class="timeline-card">
+              <div class="timeline-month">Қараша</div>
+              <div class="timeline-title">Деректерді талдау</div>
+              <div class="timeline-desc">Жиналған деректерді жүйелеу, статистикалық талдау, трендтерді анықтау және
+                тұжырым жасау.</div>
+            </div>
+          </div>
+          <div class="timeline-center">
+            <div class="timeline-dot" aria-hidden="true">🔬</div>
+          </div>
+          <div class="timeline-right"></div>
+        </div>
+
+        <div class="timeline-item fade-in fade-in-delay-3">
+          <div class="timeline-left"></div>
+          <div class="timeline-center">
+            <div class="timeline-dot" aria-hidden="true">💡</div>
+          </div>
+          <div class="timeline-right">
+            <div class="timeline-card">
+              <div class="timeline-month">Желтоқсан</div>
+              <div class="timeline-title">Шешім ұсыну</div>
+              <div class="timeline-desc">Нақты шешімдерді дайындау, іс-шаралар жоспарын жасау және мектеп басшылығына
+                ұсыну.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-in fade-in-delay-4">
+          <div class="timeline-left">
+            <div class="timeline-card">
+              <div class="timeline-month">Қаңтар</div>
+              <div class="timeline-title">Презентация</div>
+              <div class="timeline-desc">Жоба нәтижелерін мектеп қауымдастығына таныстыру, марапаттау және болашақ
+                жоспарларды белгілеу.</div>
+            </div>
+          </div>
+          <div class="timeline-center">
+            <div class="timeline-dot" aria-hidden="true">🏆</div>
+          </div>
+          <div class="timeline-right"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       PARLIAMENT SECTION
+  ============================================= -->
+  <section id="team" aria-labelledby="team-title">
+    <div class="container">
+      <div style="text-align:center;" class="fade-in">
+        <span class="section-badge">Мектеп парламенті</span>
+        <h2 class="section-title" id="team-title">Мектеп парламенті</h2>
+        <p class="section-subtitle">Жобаны жүзеге асырған мектеп парламентінің мүшелері</p>
+      </div>
+      <div class="parliament-grid">
+
+        <!-- President -->
+        <div class="parliament-card fade-in fade-in-delay-1">
+          <div class="parliament-photo-wrap">
+            <img src="picture(4).jpg" alt="Әбдіразақ Әбдірәли"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="parliament-photo-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+              </svg>
+              <span>picture(4).jpg</span>
+            </div>
+            <div class="parliament-overlay"></div>
+            <span class="parliament-num">#1</span>
+          </div>
+          <div class="parliament-info">
+            <div class="parliament-name">Әбдіразақ Әбдірәли</div>
+            <span class="parliament-fraction">Президент</span>
+          </div>
+        </div>
+
+        <!-- Prime Minister -->
+        <div class="parliament-card fade-in fade-in-delay-2">
+          <div class="parliament-photo-wrap">
+            <img src="picture(3).jpg" alt="Кеңесбайқызы Еркежан"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="parliament-photo-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+              </svg>
+              <span>picture(3).jpg</span>
+            </div>
+            <div class="parliament-overlay"></div>
+            <span class="parliament-num">#2</span>
+          </div>
+          <div class="parliament-info">
+            <div class="parliament-name">Кеңесбайқызы Еркежан</div>
+            <span class="parliament-fraction">Премьер-министр</span>
+          </div>
+        </div>
+
+        <!-- Member 3 -->
+        <div class="parliament-card fade-in fade-in-delay-3">
+          <div class="parliament-photo-wrap">
+            <img src="picture(7).jpg" alt="Асхатқызы Гүлсезім"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="parliament-photo-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+              </svg>
+              <span>picture(7).jpg</span>
+            </div>
+            <div class="parliament-overlay"></div>
+            <span class="parliament-num">#3</span>
+          </div>
+          <div class="parliament-info">
+            <div class="parliament-name">Асхатқызы Гүлсезім</div>
+            <span class="parliament-fraction">Құқық және тәртіп</span>
+          </div>
+        </div>
+
+        <!-- Member 4 -->
+        <div class="parliament-card fade-in fade-in-delay-4">
+          <div class="parliament-photo-wrap">
+            <img src="picture(10).jpg" alt="Серікбай Нұрасыл"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="parliament-photo-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+              </svg>
+              <span>picture(10).jpg</span>
+            </div>
+            <div class="parliament-overlay"></div>
+            <span class="parliament-num">#4</span>
+          </div>
+          <div class="parliament-info">
+            <div class="parliament-name">Серікбай Нұрасыл</div>
+            <span class="parliament-fraction">Өзін-өзі тану және бақыт</span>
+          </div>
+        </div>
+
+        <!-- Member 5 -->
+        <div class="parliament-card fade-in fade-in-delay-1">
+          <div class="parliament-photo-wrap">
+            <img src="picture(8).jpg" alt="Бердіхан Мади"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="parliament-photo-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+              </svg>
+              <span>picture(8).jpg</span>
+            </div>
+            <div class="parliament-overlay"></div>
+            <span class="parliament-num">#5</span>
+          </div>
+          <div class="parliament-info">
+            <div class="parliament-name">Бердіхан Мади</div>
+            <span class="parliament-fraction">Дебаттық қозғалыс</span>
+          </div>
+        </div>
+
+        <!-- Member 6 -->
+        <div class="parliament-card fade-in fade-in-delay-2">
+          <div class="parliament-photo-wrap">
+            <img src="picture(12).jpg" alt="Ғабит Ерасыл"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="parliament-photo-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+              </svg>
+              <span>picture(12).jpg</span>
+            </div>
+            <div class="parliament-overlay"></div>
+            <span class="parliament-num">#6</span>
+          </div>
+          <div class="parliament-info">
+            <div class="parliament-name">Ғабит Ерасыл</div>
+            <span class="parliament-fraction">Ақпарат және баспа</span>
+          </div>
+        </div>
+
+        <!-- Member 7 -->
+        <div class="parliament-card fade-in fade-in-delay-3">
+          <div class="parliament-photo-wrap">
+            <img src="picture(9).jpg" alt="Бауыржанұлы Нариман"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="parliament-photo-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+              </svg>
+              <span>picture(9).jpg</span>
+            </div>
+            <div class="parliament-overlay"></div>
+            <span class="parliament-num">#7</span>
+          </div>
+          <div class="parliament-info">
+            <div class="parliament-name">Бауыржанұлы Нариман</div>
+            <span class="parliament-fraction">Мәдениет және өнер</span>
+          </div>
+        </div>
+
+        <!-- Member 8 -->
+        <div class="parliament-card fade-in fade-in-delay-4">
+          <div class="parliament-photo-wrap">
+            <img src="picture(11).jpg" alt="Өтеген Ерлік"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="parliament-photo-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+              </svg>
+              <span>picture(11).jpg</span>
+            </div>
+            <div class="parliament-overlay"></div>
+            <span class="parliament-num">#8</span>
+          </div>
+          <div class="parliament-info">
+            <div class="parliament-name">Өтеген Ерлік</div>
+            <span class="parliament-fraction">Спорт</span>
+          </div>
+        </div>
+
+        <!-- Member 9 -->
+        <div class="parliament-card fade-in fade-in-delay-1">
+          <div class="parliament-photo-wrap">
+            <img src="picture(5).jpg" alt="Нұғмаддила Нұрсұлу"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="parliament-photo-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+              </svg>
+              <span>picture(5).jpg</span>
+            </div>
+            <div class="parliament-overlay"></div>
+            <span class="parliament-num">#9</span>
+          </div>
+          <div class="parliament-info">
+            <div class="parliament-name">Нұғмаддила Нұрсұлу</div>
+            <span class="parliament-fraction">Экология және еңбек</span>
+          </div>
+        </div>
+
+        <!-- Member 10 -->
+        <div class="parliament-card fade-in fade-in-delay-2">
+          <div class="parliament-photo-wrap">
+            <img src="picture(6).jpg" alt="Ерболқызы Айнұр"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="parliament-photo-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+              </svg>
+              <span>picture(6).jpg</span>
+            </div>
+            <div class="parliament-overlay"></div>
+            <span class="parliament-num">#10</span>
+          </div>
+          <div class="parliament-info">
+            <div class="parliament-name">Ерболқызы Айнұр</div>
+            <span class="parliament-fraction">Қамқорлық</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="star-students">
+        <div class="star-header fade-in">
+          <span class="section-badge">Жұлдызды оқушылар</span>
+          <h3 class="star-title">Жұлдызды оқушылар</h3>
+          <p class="star-subtitle">Үздік оқушыларды орындары бойынша ретімен таныстырамыз.</p>
+        </div>
+
+        <div class="star-ranks">
+          <div class="star-rank-block fade-in fade-in-delay-1">
+            <div class="star-rank-head">
+              <span class="star-rank-badge">1 орын</span>
+              <span class="star-rank-desc">Жеңімпаз оқушы</span>
+            </div>
+            <div class="star-grid star-grid-single">
+              <div class="parliament-card">
+                <div class="parliament-photo-wrap">
+                  <img src="picture(4).jpg" alt="Әбдіразақ Әбдірәли"
+                    onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <div class="parliament-photo-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <circle cx="12" cy="8" r="4" />
+                      <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                    </svg>
+                    <span>picture(4).jpg</span>
+                  </div>
+                  <div class="parliament-overlay"></div>
+                </div>
+                <div class="parliament-info">
+                  <div class="parliament-name">Әбдіразақ Әбдірәли</div>
+                  <span class="parliament-fraction">Президент</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="star-rank-block fade-in fade-in-delay-2">
+            <div class="star-rank-head">
+              <span class="star-rank-badge">2 орын</span>
+              <span class="star-rank-desc">Жүлдегер оқушылар</span>
+            </div>
+            <div class="star-grid">
+              <div class="parliament-card">
+                <div class="parliament-photo-wrap">
+                  <img src="picture(10).jpg" alt="Серікбай Нұрасыл"
+                    onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <div class="parliament-photo-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <circle cx="12" cy="8" r="4" />
+                      <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                    </svg>
+                    <span>picture(10).jpg</span>
+                  </div>
+                  <div class="parliament-overlay"></div>
+                </div>
+                <div class="parliament-info">
+                  <div class="parliament-name">Серікбай Нұрасыл</div>
+                  <span class="parliament-fraction">Өзін-өзі тану және бақыт</span>
+                </div>
+              </div>
+
+              <div class="parliament-card">
+                <div class="parliament-photo-wrap">
+                  <img src="picture(8).jpg" alt="Бердіхан Мади"
+                    onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <div class="parliament-photo-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <circle cx="12" cy="8" r="4" />
+                      <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                    </svg>
+                    <span>picture(8).jpg</span>
+                  </div>
+                  <div class="parliament-overlay"></div>
+                </div>
+                <div class="parliament-info">
+                  <div class="parliament-name">Бердіхан Мади</div>
+                  <span class="parliament-fraction">Дебаттық қозғалыс</span>
+                </div>
+              </div>
+
+              <div class="parliament-card">
+                <div class="parliament-photo-wrap">
+                  <img src="picture(7).jpg" alt="Асхатқызы Гүлсезім"
+                    onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <div class="parliament-photo-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <circle cx="12" cy="8" r="4" />
+                      <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                    </svg>
+                    <span>picture(7).jpg</span>
+                  </div>
+                  <div class="parliament-overlay"></div>
+                </div>
+                <div class="parliament-info">
+                  <div class="parliament-name">Асхатқызы Гүлсезім</div>
+                  <span class="parliament-fraction">Құқық және тәртіп</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="star-rank-block fade-in fade-in-delay-3">
+            <div class="star-rank-head">
+              <span class="star-rank-badge">3 орын</span>
+              <span class="star-rank-desc">Үздік нәтиже көрсеткен оқушылар</span>
+            </div>
+            <div class="star-grid">
+              <div class="parliament-card">
+                <div class="parliament-photo-wrap">
+                  <img src="picture(3).jpg" alt="Кеңесбайқызы Еркежан"
+                    onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <div class="parliament-photo-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <circle cx="12" cy="8" r="4" />
+                      <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                    </svg>
+                    <span>picture(3).jpg</span>
+                  </div>
+                  <div class="parliament-overlay"></div>
+                </div>
+                <div class="parliament-info">
+                  <div class="parliament-name">Кеңесбайқызы Еркежан</div>
+                  <span class="parliament-fraction">Премьер-министр</span>
+                </div>
+              </div>
+
+              <div class="parliament-card">
+                <div class="parliament-photo-wrap">
+                  <img src="picture(11).jpg" alt="Өтеген Ерлік"
+                    onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <div class="parliament-photo-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <circle cx="12" cy="8" r="4" />
+                      <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                    </svg>
+                    <span>picture(11).jpg</span>
+                  </div>
+                  <div class="parliament-overlay"></div>
+                </div>
+                <div class="parliament-info">
+                  <div class="parliament-name">Өтеген Ерлік</div>
+                  <span class="parliament-fraction">Спорт</span>
+                </div>
+              </div>
+
+              <div class="parliament-card">
+                <div class="parliament-photo-wrap">
+                  <img src="picture(9).jpg" alt="Бауыржанұлы Нариман"
+                    onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <div class="parliament-photo-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <circle cx="12" cy="8" r="4" />
+                      <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                    </svg>
+                    <span>picture(9).jpg</span>
+                  </div>
+                  <div class="parliament-overlay"></div>
+                </div>
+                <div class="parliament-info">
+                  <div class="parliament-name">Бауыржанұлы Нариман</div>
+                  <span class="parliament-fraction">Мәдениет және өнер</span>
+                </div>
+              </div>
+
+              <div class="parliament-card">
+                <div class="parliament-photo-wrap">
+                  <img src="picture(12).jpg" alt="Ғабит Ерасыл"
+                    onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <div class="parliament-photo-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <circle cx="12" cy="8" r="4" />
+                      <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                    </svg>
+                    <span>picture(12).jpg</span>
+                  </div>
+                  <div class="parliament-overlay"></div>
+                </div>
+                <div class="parliament-info">
+                  <div class="parliament-name">Ғабит Ерасыл</div>
+                  <span class="parliament-fraction">Ақпарат және баспа</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CONTACT SECTION
+  ============================================= -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div style="text-align:center;" class="fade-in">
+        <span class="section-badge">Байланыс</span>
+        <h2 class="section-title" id="contact-title">Бізбен байланысыңыз</h2>
+        <p class="section-subtitle">Сұрақтарыңыз бар ма? Хат жіберіңіз, біз жауап береміз!</p>
+      </div>
+      <div class="contact-form-wrap fade-in">
+        <div class="contact-form">
+          <!-- Success message (hidden by default) -->
+          <div class="form-success" id="formSuccess" role="alert" aria-live="polite">
+            <div class="form-success-icon" aria-hidden="true">✅</div>
+            <h3>Хабарламаңыз жіберілді!</h3>
+            <p>Рахмет! Жақын арада сізбен байланысамыз.</p>
+          </div>
+          <!-- Contact form -->
+          <form id="contactForm" novalidate aria-label="Байланыс формасы">
+            <div class="form-group">
+              <label for="nameInput">Аты-жөніңіз</label>
+              <input type="text" id="nameInput" name="name" placeholder="Мысалы: Айгерім Бекова" autocomplete="name"
+                aria-required="true" />
+              <div class="form-error-msg" id="nameError" role="alert">Аты-жөніңізді енгізіңіз (кемінде 2 символ)</div>
+            </div>
+            <div class="form-group">
+              <label for="emailInput">Email мекенжайы</label>
+              <input type="email" id="emailInput" name="email" placeholder="mymail@example.com" autocomplete="email"
+                aria-required="true" />
+              <div class="form-error-msg" id="emailError" role="alert">Дұрыс email мекенжайын енгізіңіз</div>
+            </div>
+            <div class="form-group">
+              <label for="messageInput">Хабарламаңыз</label>
+              <textarea id="messageInput" name="message"
+                placeholder="Жобамыз туралы сұрағыңызды немесе пікіріңізді жазыңыз..." aria-required="true"></textarea>
+              <div class="form-error-msg" id="messageError" role="alert">Хабарламаңызды жазыңыз (кемінде 10 символ)
+              </div>
+            </div>
+            <button type="submit" class="btn-submit" id="submitBtn">
+              Хабарлама жіберу →
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       FOOTER
+  ============================================= -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <div class="footer-logo-badge" aria-hidden="true">ЖҮЖ</div>
+          <div class="footer-logo-text">
+            <div class="footer-logo-name">Жылдың Үздік Жобасы</div>
+            <div class="footer-logo-tag">Мектеп өмірін жақсарту</div>
+          </div>
+        </div>
+        <div class="footer-socials" aria-label="Әлеуметтік желілер">
+          <a href="https://www.instagram.com/135school.parlament?igsh=cTZwbWdlMHJ1aHdx&utm_source=qr" target="_blank" rel="noopener noreferrer" class="footer-social instagram" aria-label="Instagram" title="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="https://www.tiktok.com/@135mektep.parlament?_r=1&_t=ZS-95YeLRZwV9U" target="_blank" rel="noopener noreferrer" class="footer-social tiktok" aria-label="TikTok" title="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.51a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.73a8.19 8.19 0 0 0 4.76 1.52V6.81a4.83 4.83 0 0 1-1-.12z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 <span>Жылдың Үздік Жобасы</span>. Барлық құқықтар қорғалған.</p>
+        <div class="footer-links">
+          <a href="#about">Жоба туралы</a>
+          <a href="#team">Команда</a>
+          <a href="#contact">Байланыс</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =============================================
+       JAVASCRIPT
+  ============================================= -->
+  <script>
+    /* =============================================
+       1. NAVBAR SCROLL BEHAVIOR
+    ============================================= */
+    const navbar = document.getElementById('navbar');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 60) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    }, { passive: true });
+
+    /* =============================================
+       2. HAMBURGER / MOBILE MENU
+    ============================================= */
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileClose = document.getElementById('mobileClose');
+
+    function openMobileMenu() {
+      mobileMenu.classList.add('open');
+      hamburger.classList.add('active');
+      hamburger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMobileMenu() {
+      mobileMenu.classList.remove('open');
+      hamburger.classList.remove('active');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    hamburger.addEventListener('click', () => {
+      if (mobileMenu.classList.contains('open')) {
+        closeMobileMenu();
+      } else {
+        openMobileMenu();
+      }
+    });
+    mobileClose.addEventListener('click', closeMobileMenu);
+
+    // Close on ESC key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+        closeMobileMenu();
+      }
+    });
+
+    /* =============================================
+       3. INTERSECTION OBSERVER — FADE-IN ANIMATIONS
+    ============================================= */
+    const fadeEls = document.querySelectorAll('.fade-in');
+
+    const fadeObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          fadeObserver.unobserve(entry.target); // animate only once
+        }
+      });
+    }, {
+      threshold: 0.12,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    fadeEls.forEach(el => fadeObserver.observe(el));
+
+    /* =============================================
+       4. STAT COUNTERS (count up on scroll)
+    ============================================= */
+    const statNumbers = document.querySelectorAll('.stat-number[data-target]');
+    let countersStarted = false;
+
+    function easeOutCubic(t) {
+      return 1 - Math.pow(1 - t, 3);
+    }
+
+    function animateCounter(el, target, suffix, duration) {
+      const start = performance.now();
+
+      function update(now) {
+        const elapsed = now - start;
+        const progress = Math.min(elapsed / duration, 1);
+        const value = Math.round(easeOutCubic(progress) * target);
+        el.textContent = value + suffix;
+        if (progress < 1) requestAnimationFrame(update);
+      }
+      requestAnimationFrame(update);
+    }
+
+    const statsSection = document.getElementById('statsGrid');
+    if (statsSection) {
+      const statsObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && !countersStarted) {
+            countersStarted = true;
+            statNumbers.forEach((el, i) => {
+              const target = parseInt(el.getAttribute('data-target'), 10);
+              const suffix = el.getAttribute('data-suffix') || '';
+              setTimeout(() => animateCounter(el, target, suffix, 1800), i * 150);
+            });
+          }
+        });
+      }, { threshold: 0.3 });
+      statsObserver.observe(statsSection);
+    }
+
+    /* =============================================
+       5. BAR CHART — animate width on scroll
+    ============================================= */
+    const barFills = document.querySelectorAll('.bar-fill');
+    let barsStarted = false;
+
+    const barChart = document.getElementById('barChart');
+    if (barChart) {
+      const barObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && !barsStarted) {
+            barsStarted = true;
+            barFills.forEach((bar, i) => {
+              const width = bar.getAttribute('data-width');
+              setTimeout(() => {
+                bar.style.width = width + '%';
+              }, i * 120);
+            });
+          }
+        });
+      }, { threshold: 0.3 });
+      barObserver.observe(barChart);
+    }
+
+    /* =============================================
+       6. CONTACT FORM VALIDATION
+    ============================================= */
+    const contactForm = document.getElementById('contactForm');
+    const formSuccess = document.getElementById('formSuccess');
+
+    const nameInput = document.getElementById('nameInput');
+    const emailInput = document.getElementById('emailInput');
+    const messageInput = document.getElementById('messageInput');
+
+    const nameError = document.getElementById('nameError');
+    const emailError = document.getElementById('emailError');
+    const messageError = document.getElementById('messageError');
+
+    function showError(input, errorEl) {
+      input.classList.add('error');
+      errorEl.classList.add('show');
+    }
+
+    function clearError(input, errorEl) {
+      input.classList.remove('error');
+      errorEl.classList.remove('show');
+    }
+
+    function validateEmail(email) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+
+    // Real-time validation on blur
+    nameInput.addEventListener('blur', () => {
+      if (nameInput.value.trim().length >= 2) {
+        clearError(nameInput, nameError);
+      } else {
+        showError(nameInput, nameError);
+      }
+    });
+    nameInput.addEventListener('input', () => {
+      if (nameInput.value.trim().length >= 2) clearError(nameInput, nameError);
+    });
+
+    emailInput.addEventListener('blur', () => {
+      if (validateEmail(emailInput.value.trim())) {
+        clearError(emailInput, emailError);
+      } else {
+        showError(emailInput, emailError);
+      }
+    });
+    emailInput.addEventListener('input', () => {
+      if (validateEmail(emailInput.value.trim())) clearError(emailInput, emailError);
+    });
+
+    messageInput.addEventListener('blur', () => {
+      if (messageInput.value.trim().length >= 10) {
+        clearError(messageInput, messageError);
+      } else {
+        showError(messageInput, messageError);
+      }
+    });
+    messageInput.addEventListener('input', () => {
+      if (messageInput.value.trim().length >= 10) clearError(messageInput, messageError);
+    });
+
+    // Form submit
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      let isValid = true;
+
+      if (nameInput.value.trim().length < 2) {
+        showError(nameInput, nameError);
+        isValid = false;
+      } else {
+        clearError(nameInput, nameError);
+      }
+
+      if (!validateEmail(emailInput.value.trim())) {
+        showError(emailInput, emailError);
+        isValid = false;
+      } else {
+        clearError(emailInput, emailError);
+      }
+
+      if (messageInput.value.trim().length < 10) {
+        showError(messageInput, messageError);
+        isValid = false;
+      } else {
+        clearError(messageInput, messageError);
+      }
+
+      if (isValid) {
+        // Show loading state
+        const btn = document.getElementById('submitBtn');
+        btn.textContent = 'Жіберілуде...';
+        btn.style.opacity = '0.8';
+        btn.disabled = true;
+
+        // Simulate sending (no server)
+        setTimeout(() => {
+          contactForm.style.display = 'none';
+          formSuccess.classList.add('show');
+
+          // Reset for potential re-use
+          setTimeout(() => {
+            contactForm.reset();
+            contactForm.style.display = 'block';
+            formSuccess.classList.remove('show');
+            btn.textContent = 'Хабарлама жіберу →';
+            btn.style.opacity = '1';
+            btn.disabled = false;
+          }, 5000);
+        }, 1200);
+      }
+    });
+
+    /* =============================================
+       7. SMOOTH SCROLL for anchor links
+    ============================================= */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = 72; // navbar height
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+
+    /* =============================================
+       8. ACTIVE NAV LINK on scroll (highlight)
+    ============================================= */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinksAll = document.querySelectorAll('.nav-links a');
+
+    const activeObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinksAll.forEach(link => {
+            link.style.color = '';
+            link.style.background = '';
+          });
+          const id = entry.target.getAttribute('id');
+          const active = document.querySelector(`.nav-links a[href="#${id}"]`);
+          if (active && !active.classList.contains('nav-cta')) {
+            active.style.color = 'rgba(255,255,255,1)';
+            active.style.background = 'rgba(255,255,255,0.1)';
+          }
+        }
+      });
+    }, { threshold: 0.4 });
+
+    sections.forEach(sec => activeObserver.observe(sec));
+
+    /* =============================================
+       9. RIPPLE EFFECT on submit button
+    ============================================= */
+    const submitBtn = document.getElementById('submitBtn');
+    submitBtn.addEventListener('click', function (e) {
+      const rect = this.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const ripple = document.createElement('span');
+      ripple.style.cssText = `
+        position:absolute; border-radius:50%;
+        background:rgba(255,255,255,0.25);
+        width:10px; height:10px;
+        top:${y - 5}px; left:${x - 5}px;
+        transform:scale(0); animation:rippleEffect 0.6s linear;
+        pointer-events:none;
+      `;
+      this.style.position = 'relative';
+      this.appendChild(ripple);
+      setTimeout(() => ripple.remove(), 700);
+    });
+
+    // Add ripple keyframes dynamically
+    const styleEl = document.createElement('style');
+    styleEl.textContent = `
+      @keyframes rippleEffect {
+        to { transform: scale(40); opacity: 0; }
+      }
+    `;
+    document.head.appendChild(styleEl);
+
+    /* =============================================
+       10. DIPLOMA LIGHTBOX
+    ============================================= */
+    window.openLightbox = function (imgPath, title) {
+      const lightbox = document.getElementById('diplomaLightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      if (lightbox && lightboxImg) {
+        lightboxImg.src = imgPath;
+        lightboxImg.alt = title;
+        lightbox.classList.add('open');
+      }
+    };
+
+    window.closeLightbox = function () {
+      const lightbox = document.getElementById('diplomaLightbox');
+      if (lightbox) lightbox.classList.remove('open');
+    };
+
+    // Close lightbox on Escape key
+    document.addEventListener('keydown', function (event) {
+      if (event.key === "Escape") {
+        closeLightbox();
+      }
+    });
+
+    /* =============================================
+       11. PARTICLE SYSTEM — Interactive hero particles
+    ============================================= */
+    (function initParticles() {
+      const canvas = document.getElementById('particleCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let w, h, particles = [], mouse = { x: -1000, y: -1000 };
+      const PARTICLE_COUNT = 80;
+      const MAX_DIST = 120;
+
+      function resize() {
+        w = canvas.width = canvas.offsetWidth;
+        h = canvas.height = canvas.offsetHeight;
+      }
+
+      window.addEventListener('resize', resize);
+      resize();
+
+      // Track mouse over hero
+      const heroEl = document.getElementById('hero');
+      heroEl.addEventListener('mousemove', (e) => {
+        const rect = heroEl.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+      });
+      heroEl.addEventListener('mouseleave', () => {
+        mouse.x = -1000;
+        mouse.y = -1000;
+      });
+
+      class Particle {
+        constructor() {
+          this.reset();
+        }
+        reset() {
+          this.x = Math.random() * w;
+          this.y = Math.random() * h;
+          this.vx = (Math.random() - 0.5) * 0.5;
+          this.vy = (Math.random() - 0.5) * 0.5;
+          this.r = Math.random() * 2 + 0.5;
+          this.alpha = Math.random() * 0.5 + 0.1;
+        }
+        update() {
+          this.x += this.vx;
+          this.y += this.vy;
+
+          // Mouse repulsion
+          const dx = this.x - mouse.x;
+          const dy = this.y - mouse.y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist < 100) {
+            this.vx += dx / dist * 0.3;
+            this.vy += dy / dist * 0.3;
+          }
+
+          // Damping
+          this.vx *= 0.99;
+          this.vy *= 0.99;
+
+          if (this.x < 0 || this.x > w) this.vx *= -1;
+          if (this.y < 0 || this.y > h) this.vy *= -1;
+
+          // Clamp
+          this.x = Math.max(0, Math.min(w, this.x));
+          this.y = Math.max(0, Math.min(h, this.y));
+        }
+        draw() {
+          ctx.beginPath();
+          ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(100, 181, 246, ${this.alpha})`;
+          ctx.fill();
+        }
+      }
+
+      for (let i = 0; i < PARTICLE_COUNT; i++) {
+        particles.push(new Particle());
+      }
+
+      function connectParticles() {
+        for (let i = 0; i < particles.length; i++) {
+          for (let j = i + 1; j < particles.length; j++) {
+            const dx = particles[i].x - particles[j].x;
+            const dy = particles[i].y - particles[j].y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < MAX_DIST) {
+              const alpha = (1 - dist / MAX_DIST) * 0.15;
+              ctx.beginPath();
+              ctx.moveTo(particles[i].x, particles[i].y);
+              ctx.lineTo(particles[j].x, particles[j].y);
+              ctx.strokeStyle = `rgba(100, 181, 246, ${alpha})`;
+              ctx.lineWidth = 0.5;
+              ctx.stroke();
+            }
+          }
+        }
+      }
+
+      function animate() {
+        ctx.clearRect(0, 0, w, h);
+        particles.forEach(p => { p.update(); p.draw(); });
+        connectParticles();
+        requestAnimationFrame(animate);
+      }
+
+      animate();
+    })();
+
+    /* =============================================
+       12. TILT EFFECT on cards
+    ============================================= */
+    document.querySelectorAll('.about-card, .stat-card').forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotateX = (y - centerY) / centerY * -5;
+        const rotateY = (x - centerX) / centerX * 5;
+        card.style.transform = `perspective(600px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
+    });
+  </script>
+</body>
+
+</html>
